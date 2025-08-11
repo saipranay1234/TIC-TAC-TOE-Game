@@ -1,0 +1,1 @@
+A classic Tic-Tac-Toe game built using HTML, CSS, and JavaScript. This project is a fun and interactive way to sharpen frontend skills while implementing game logic . Challenge a friend or play against yourself—may the best strategist win!
